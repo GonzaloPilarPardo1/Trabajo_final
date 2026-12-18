@@ -1,0 +1,32 @@
+.leftSide_wh_logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0px;
+}
+.wh_logo_text {
+  display: flex;
+  color:var(--color_wh);
+  font-weight: bold;
+  font-size: 30px;
+}
+.wh_logo_iconos {
+  display: flex;
+  align-items: center;
+  
+}
+
+.wh_logo_iconos div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--color_wh);
+    color: var(--color_blanco);
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    line-height: 1;
+    padding-bottom: 3px;
+}

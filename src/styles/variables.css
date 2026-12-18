@@ -1,0 +1,31 @@
+:root {
+  /* COLORES */
+  --color_gris: #f0f2f5;
+  --color_blanco: #ffffff;
+  --color_wh_hover: #16a085;
+  --color_wh: #1daa61;
+  --color_wh_fondo: #1daa61;
+  --color_wh_msj: #d9fdd3;
+  --color_gris_selected_hover: #f6f5f4;
+  --color_font_principal: #50565c;
+  --color_font_secundario: #aca8a3;
+
+  /*#77C5A0 #1DAA61*/
+  /* TIPOGRAFÍA */
+  --fuente_principal: "Segoe UI", Helvetica, Arial, sans-serif;
+  --texto_normal: 14px;
+  --texto_grande: 18px;
+  --titulo: 24px;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  gap: 0px;
+}
+
+main {
+  font-family: var(--fuente_principal);
+  font-size: var(--texto_normal);
+}

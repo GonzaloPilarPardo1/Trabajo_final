@@ -1,0 +1,30 @@
+.Profile {
+  display: flex;
+  justify-content: space-between;
+  background: var(--color_blanco);
+  box-shadow: 10px 10px 23px -7px rgba(0, 0, 0, 0.69);
+  -webkit-box-shadow: 10px 10px 23px -7px rgba(0, 0, 0, 0.69);
+  -moz-box-shadow: 10px 10px 23px -7px rgba(0, 0, 0, 0.69);
+
+}
+.Profile_informacio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.Profile_img {
+  margin: 5px;
+}
+.Profile_name {
+  display: flex;
+  color: var(--color_rosa);
+  background: var(--color_rosa);
+}
+.Profile_iconos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-weight: bold;
+}

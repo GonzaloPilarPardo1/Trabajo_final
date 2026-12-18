@@ -1,0 +1,18 @@
+tilde <i class="bi bi-check-square"></i>
+WH <i class="bi bi-whatsapp"></i>
+smile <i class="bi bi-emoji-smile"></i>
+controles <i class="bi bi-sliders"></i>
+microfono <i class="bi bi-mic"></i>
+nuevo contacto <i class="bi bi-person-plus-fill"></i>
+doble tilde <i class="bi bi-check2-all"></i>
+tilde <i class="bi bi-check2"></i>
+3 puntos vertical <i class="bi bi-three-dots-vertical"></i>
+3 puntos horizontal <i class="bi bi-three-dots"></i>
+bote de basura <i class="bi bi-trash"></i>
+enviar <i class="bi bi-send-fill"></i>
+teléfono <i class="bi bi-telephone"></i>
+video <i class="bi bi-camera-video"></i>
+
+<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z" fill="currentColor"></path></svg>
+
+<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z" fill="currentColor"></path></svg>
