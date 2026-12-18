@@ -13,11 +13,23 @@ export default function ChatDetailScreen() {
         <span className="texto_inicio">Elegí una conversación del sidebar para empezar a chatear.</span>
       </div>
 
-    );
-  }
-  return <h1>hola mundo</h1>;
-}
+    )}
+ 
+  return(
+       <div className="chat_detail">
+      <header className="chat_detail_profile">
+        <Profile/>
+      </header>
+      <div className="chat_detail_chat">
+        <ChatDetaild/>
+      </div>
+      <div className="chat_detail_form_container" >
+        <Form_Send/>
+      </div>
+    </div>
 
+  ) 
+}
 /*
 
 
