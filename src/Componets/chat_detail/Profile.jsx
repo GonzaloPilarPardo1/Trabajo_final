@@ -1,11 +1,13 @@
+import { useParams } from "react-router";
 import { contact_list } from "../../Hook/contactData";
 import "./Profile.css";
 
 export default function Profile() {
-  const id = 2;
+  const id=useParams();
+  console.log(id.id)
 
   for (const contact of contact_list) {
-    if (contact.id_contact === id) {
+    if (contact.id_contact === Number(id.id)) {
       return (
         <div className="Profile">
           <div className="Profile_informacio">
