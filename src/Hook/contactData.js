@@ -48,5 +48,39 @@ export const contact_list = [
     last_message_content: "Llevo unas birritas",
     unread_messages: 0,
     is_pinned: false,
+    chat:[
+            {
+      orden:1,
+      mensaje:"Hola",
+      hora:'12:02',
+      propio:true,
+      entregado:true,
+      leido:true
+    },
+    {
+      orden:2,
+      mensaje:"ggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg",
+      hora:'12:02',
+      propio:true,
+      entregado:true,
+      leido:true
+    },
+    {
+      orden:3,
+      mensaje:"Hola Gonza",
+      hora:'12:04',
+      propio:false,
+      entregado:true,
+      leido:true
+    },
+    {
+      orden:4,
+      mensaje:"Poniendo de manifiesto nuestro deseo inconsciente de descubrirle un sentido definitivo a la vida, tanto si este deriva de una fuente espiritual como si proviene de otro tipo de inspiración o influencia, el doctor Frankl aborda un tema de especial relevancia en un momento en el que la sensación de que nuestra vida carece de un significado auténtico ha penetrado considerablemente en los cimientos de la sociedad contemporánea.",
+      hora:'12:06',
+      propio:false,
+      entregado:true,
+      leido:true
+    }
+    ]
   },
 ];

@@ -1,8 +1,43 @@
-.chat_detaild{
-    background-image: url('https://scontent.fcor11-2.fna.fbcdn.net/v/t39.30808-6/496943372_1234037505396396_7012790950755994582_n.jpg?stp=dst-jpg_tt6&cstp=mx666x1440&ctp=s666x1440&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=v44Uq23np24Q7kNvwFxYFFm&_nc_oc=AdrpZn3VXuUNkylLeXqcG0qU34JkfBj9SuEu3cXE1MH_Mqsg_PJq-9aH6MUSSy3N5XG0utoZFbq8i-CTXBQQur4v&_nc_zt=23&_nc_ht=scontent.fcor11-2.fna&_nc_gid=umbW99Iqvxqf-sI5bjdlIA&_nc_ss=7b389&oh=00_AQUzFTG5VUYuUVKzHh4Q9ThT3ZgH9b8zwhBWwcrhDPcu3Q&oe=6B2B08C5');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    height: 100%;
+.chat_detaild {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 15px;
+  box-sizing: border-box;
+  gap: 12px;
+}
+.mensaje_chat {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 65%;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
 
+.mensaje_chat p {
+  margin: 0;
+  min-width: 0;
+}
+
+.mensaje_chat span {
+  font-size: 11px;
+}
+
+.mensaje_propio {
+  align-self: flex-end;
+  background-color: #d9fdd3;
+}
+
+.mensaje_recibido {
+  align-self: flex-start;
+  background-color: white;
+}
+
+.chat_detail_chat {
+  width: 100%;
+  height: 86vh;
 }
