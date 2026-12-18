@@ -15,6 +15,7 @@ export default function Profile() {
             </div>
             <div className="Profile_name">
               <h2>{contact.name}</h2>
+              <h4>ultima conexcion {contact.last_message_time}</h4>
             </div>
           </div>
           <div className="Profile_iconos">

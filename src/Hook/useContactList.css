@@ -56,4 +56,19 @@ img{
 .last_message_content {
     align-self: flex-start;
 }
+.conversacion:hover{
+    background: var(--color_gris);
 
+}
+
+.conversacion {
+  cursor: pointer;
+}
+
+.conversacion:hover {
+  background-color: #e9edef;
+}
+
+.conversacion_activa {
+  background-color: #d9fdd3;
+}

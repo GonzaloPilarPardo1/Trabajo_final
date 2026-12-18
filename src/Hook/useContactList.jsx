@@ -1,14 +1,27 @@
 import { contact_list } from "./contactData";
-import { useNavigate } from "react-router";
+import { useNavigate, useLocation } from "react-router";
 import { Pin } from "lucide-react";
 import "./useContactList.css";
 
+
+
 export default function ChatList() {
-  const navigate = useNavigate();
   const chats = [];
+  const location = useLocation();
+  const navigate = useNavigate();
+
+
   for (let contact of contact_list) {
     chats.push(
-      <div className="conversacion" key={contact.id_contact}   onClick={() => navigate(`/${contact.id_contact}`)}>
+      <div
+        className={`conversacion ${
+          location.pathname === `/${contact.id_contact}`
+            ? "conversacion_activa"
+            : ""
+        }`}
+        key={contact.id_contact}
+        onClick={() => navigate(`/${contact.id_contact}`)}
+      >
         <div className="imagen">
           <img src={contact.url_profile} alt="imagen profile" />
         </div>

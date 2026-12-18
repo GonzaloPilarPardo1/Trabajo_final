@@ -18,8 +18,12 @@
 }
 .Profile_name {
   display: flex;
+  flex-direction: column;
+  align-items:start;
   color: var(--color_rosa);
   background: var(--color_rosa);
+  margin:0px;
+  padding: 0px;
 }
 .Profile_iconos {
   display: flex;
@@ -27,4 +31,11 @@
   align-items: center;
   gap: 20px;
   font-weight: bold;
+}
+
+.Profile_name h2,
+.Profile_name h4 {
+  margin: 0;
+  padding: 0;
+  line-height: 1.2;
 }
